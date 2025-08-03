@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="13529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_0" orientation="landscape">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13527"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HVD Fonts - BrandonText-Bold.otf">
+            <string>BrandonText-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SheetCollectionCell" id="kWE-03-sDT" customClass="SheetCollectionCell" customModule="AlphaTubApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="152" height="161"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO">
+                <rect key="frame" x="0.0" y="0.0" width="152" height="161"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="img_placeholder" translatesAutoresizingMaskIntoConstraints="NO" id="fmT-KU-ky1" customClass="AnimatableImageView" customModule="IBAnimatable">
+                        <rect key="frame" x="8" y="8" width="136" height="105"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" white="0.66666666666666663" alpha="1" colorSpace="calibratedWhite"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="point" keyPath="shadowOffset">
+                                <point key="value" x="0.0" y="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.69999999999999996"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Animals" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VSL-s9-pA2">
+                        <rect key="frame" x="8" y="129" width="136" height="24"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="24" id="XHR-dT-s4a"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="BrandonText-Bold" family="Brandon Text" pointSize="16"/>
+                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="0.85210081339999999" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gtG-G2-CGy">
+                        <rect key="frame" x="120" y="8" width="24" height="24"/>
+                        <state key="normal" image="ic_cancle_circle"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="exclusiveTouchEnabled" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                        <connections>
+                            <action selector="btnActionCross:" destination="kWE-03-sDT" eventType="touchUpInside" id="qr4-tI-6Xa"/>
+                        </connections>
+                    </button>
+                    <label hidden="YES" opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hXH-oU-jIW" customClass="AnimatableLabel" customModule="IBAnimatable">
+                        <rect key="frame" x="124" y="4" width="24" height="24"/>
+                        <color key="backgroundColor" red="0.30196078430000001" green="0.6705882353" blue="0.95686274510000002" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="24" id="D7d-EE-6uC"/>
+                            <constraint firstAttribute="width" constant="24" id="vSI-r5-MAg"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="BrandonText-Bold" family="Brandon Text" pointSize="14"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                </subviews>
+            </view>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+            <constraints>
+                <constraint firstItem="fmT-KU-ky1" firstAttribute="top" secondItem="kWE-03-sDT" secondAttribute="top" constant="8" id="096-e0-82X"/>
+                <constraint firstItem="gtG-G2-CGy" firstAttribute="trailing" secondItem="fmT-KU-ky1" secondAttribute="trailing" id="4SL-WN-Q6j"/>
+                <constraint firstItem="VSL-s9-pA2" firstAttribute="centerX" secondItem="fmT-KU-ky1" secondAttribute="centerX" id="6rR-pd-368"/>
+                <constraint firstItem="VSL-s9-pA2" firstAttribute="leading" secondItem="fmT-KU-ky1" secondAttribute="leading" id="7jY-bm-C4n"/>
+                <constraint firstAttribute="bottom" secondItem="VSL-s9-pA2" secondAttribute="bottom" constant="8" id="9AE-bc-SW7"/>
+                <constraint firstItem="VSL-s9-pA2" firstAttribute="trailing" secondItem="fmT-KU-ky1" secondAttribute="trailing" id="DSD-ms-IoE"/>
+                <constraint firstItem="hXH-oU-jIW" firstAttribute="top" secondItem="fmT-KU-ky1" secondAttribute="top" constant="-4" id="Eg1-0Q-dha"/>
+                <constraint firstItem="gtG-G2-CGy" firstAttribute="top" secondItem="fmT-KU-ky1" secondAttribute="top" id="QC4-th-fJw"/>
+                <constraint firstItem="VSL-s9-pA2" firstAttribute="top" secondItem="fmT-KU-ky1" secondAttribute="bottom" constant="16" id="S0P-W7-n7C"/>
+                <constraint firstItem="fmT-KU-ky1" firstAttribute="leading" secondItem="kWE-03-sDT" secondAttribute="leading" constant="8" id="goA-MD-5a6"/>
+                <constraint firstItem="hXH-oU-jIW" firstAttribute="trailing" secondItem="fmT-KU-ky1" secondAttribute="trailing" constant="4" id="i2j-qs-wFn"/>
+                <constraint firstAttribute="trailing" secondItem="fmT-KU-ky1" secondAttribute="trailing" constant="8" id="odu-EZ-gPZ"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="39L-Rt-8ND"/>
+            <size key="customSize" width="152" height="161"/>
+            <connections>
+                <outlet property="btnCross" destination="gtG-G2-CGy" id="yH0-VM-w7R"/>
+                <outlet property="heightName" destination="XHR-dT-s4a" id="4z7-Vt-v0O"/>
+                <outlet property="img" destination="fmT-KU-ky1" id="TL4-Ea-Scv"/>
+                <outlet property="lblCount" destination="hXH-oU-jIW" id="rXk-Vu-qOC"/>
+                <outlet property="lblName" destination="VSL-s9-pA2" id="I3U-v0-b8j"/>
+            </connections>
+            <point key="canvasLocation" x="-91" y="-117"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="ic_cancle_circle" width="24" height="24"/>
+        <image name="img_placeholder" width="465" height="320"/>
+    </resources>
+</document>
